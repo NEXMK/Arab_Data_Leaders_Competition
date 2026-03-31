@@ -84,10 +84,10 @@ The dashboard aims to simulate a real-world sales analytics solution by combinin
 ## 5-Dashboard
 
 ### Page 1
-![Dashboard](https://github.com/NEXMK/Sales_Performance_Dashboard/blob/main/page1.png)
+![Dashboard]([https://github.com/NEXMK/Sales_Performance_Dashboard/blob/main/page1.png](https://github.com/NEXMK/Arab_Data_Leaders_Competition/blob/main/Screenshot%202026-03-31%20111617.png)
 
 ### Page 2
-![Dashboard](https://github.com/NEXMK/Sales_Performance_Dashboard/blob/main/page2.png)
+![Dashboard]([https://github.com/NEXMK/Sales_Performance_Dashboard/blob/main/page2.png](https://github.com/NEXMK/Arab_Data_Leaders_Competition/blob/main/Screenshot%202026-03-31%20111702.png)
 
 ### Page 3
-![Dashboard](https://github.com/NEXMK/Sales_Performance_Dashboard/blob/main/page3.png)
+![Dashboard]([https://github.com/NEXMK/Sales_Performance_Dashboard/blob/main/page3.png](https://github.com/NEXMK/Arab_Data_Leaders_Competition/blob/main/Screenshot%202026-03-31%20111733.png))
