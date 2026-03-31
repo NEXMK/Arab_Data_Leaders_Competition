@@ -91,3 +91,9 @@ The dashboard aims to simulate a real-world sales analytics solution by combinin
 
 ### Page 3
 ![Dashboard](https://github.com/NEXMK/Arab_Data_Leaders_Competition/blob/main/Screenshot%202026-03-31%20111733.png)
+
+### Navigation Pane 
+![Dashboard](https://github.com/NEXMK/Arab_Data_Leaders_Competition/blob/main/Screenshot%202026-03-31%20113332.png)
+
+### Data Modeling
+![Dashboard](https://github.com/NEXMK/Arab_Data_Leaders_Competition/blob/main/Screenshot%202026-03-31%20113405.png)
